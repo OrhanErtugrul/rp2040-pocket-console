@@ -22,7 +22,7 @@ U8G2_SH1106_128X64_NONAME_F_HW_I2C oled(U8G2_R0, U8X8_PIN_NONE);
 
 // ---------- Pinler ----------
 const uint8_t PIN_SDA = 4, PIN_SCL = 5;
-const uint8_t BTN_UP = 6, BTN_DOWN = 7, BTN_LEFT = 8, BTN_RIGHT = 9;
+const uint8_t BTN_UP = 6, BTN_DOWN = 7, BTN_LEFT = 8, BTN_RIGHT = 10;
 
 enum { B_UP = 0, B_RIGHT = 1, B_DOWN = 2, B_LEFT = 3 };
 const uint8_t BTN_PINS[4] = { BTN_UP, BTN_RIGHT, BTN_DOWN, BTN_LEFT };
