@@ -12,7 +12,7 @@ import framebuf, time, random, math
 
 SDA, SCL = 4, 5
 COL_OFFSET = 2   # SH1106 icin 2. Goruntu 2 piksel kaymissa 0 yap.
-BTN_UP, BTN_DOWN, BTN_LEFT, BTN_RIGHT = 6, 7, 8, 9  # tus pinleri
+BTN_UP, BTN_DOWN, BTN_LEFT, BTN_RIGHT = 6, 7, 8, 10  # tus pinleri
 
 
 # ---------- SH1106 surucusu ----------
