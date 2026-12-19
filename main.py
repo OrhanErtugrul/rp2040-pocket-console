@@ -2,7 +2,7 @@
 #  Mini Konsol - GALAKSI SAVUNMASI (MicroPython / Thonny)
 #  Kart  : Waveshare RP2040-Zero
 #  Ekran : 1.3" 128x64 I2C OLED (SH1106) -> surucu bu dosyada
-#  Tuslar: GP6 yukari, GP7 asagi, GP8 sol, GP9 sag (basinca GND)
+#  Tuslar: GP6 yukari, GP7 asagi, GP8 sol, GP10 sag (basinca GND)
 #
 #  Sol/Sag: hareket | Yukari: ates (basili tut) | Asagi: bomba
 #  Karta "main.py" adiyla kaydet, guc verince kendiliginden baslar.
